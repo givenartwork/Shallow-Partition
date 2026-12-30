@@ -6,7 +6,7 @@ It checks the AppleDouble signature so ordinary files with names starting with `
 
 ## Install on macOS 13 or newer
 
-1. Download **Shallow-Partition-1.0.0.zip** from [GitHub Releases](https://github.com/givenartwork/ExFATClean/releases/latest). Sign in with an account that can access the private repository.
+1. Download **Shallow-Partition-1.0.0.zip** from [GitHub Releases](https://github.com/givenartwork/Shallow-Partition/releases/latest).
 2. Extract the ZIP and move **Shallow Partition.app** to **Applications**.
 3. Open the app and click **Start Cleaning**. If macOS asks, allow access to removable volumes and enable its background activity in **System Settings → General → Login Items**.
 
