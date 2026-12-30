@@ -4,7 +4,8 @@ destination=${1:?Usage: sh macOS/build.sh /absolute/path/to/output-directory}
 cd "$(dirname "$0")/.."
 
 app="$destination/Shallow Partition.app"
-mkdir -p "$app/Contents/MacOS" "$app/Contents/Library/LaunchAgents"
+mkdir -p "$app/Contents/MacOS" "$app/Contents/Library/LaunchAgents" "$app/Contents/Resources"
+cp macOS/Resources/AppIcon.icns "$app/Contents/Resources/"
 cp macOS/Info.plist "$app/Contents/"
 cp macOS/local.shallow-partition.cleaner.plist "$app/Contents/Library/LaunchAgents/"
 
